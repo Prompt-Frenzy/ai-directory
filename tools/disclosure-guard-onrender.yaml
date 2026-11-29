@@ -27,9 +27,10 @@ sample_use_case: An advertising agency uploads a batch of AI-generated ad creati
 submitted_by: Iceman2050
 submitted_at: 2026-10-13T19:17:04.184Z
 verification:
-  status: pending
+  status: failed
   first_verified_at: 2026-10-13T19:17:04.184Z
-  last_checked_at: 2026-11-22T14:47:52.067Z
+  last_checked_at: 2026-11-29T15:47:19.543Z
   last_passed_at: 2026-11-08T13:45:44.691Z
-  failure_count: 2
+  failure_count: 3
   failure_reason: "fetch failed: HTTP 503"
+  failed_at: 2026-11-29T15:47:19.543Z

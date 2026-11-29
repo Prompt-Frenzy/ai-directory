@@ -22,9 +22,9 @@ sample_use_case: A founder preparing for a significant AI Statement of Work (SOW
   refine their SOW and anticipate project requirements more accurately.
 submitted_at: 2026-09-18T15:16:47.190Z
 verification:
-  status: verified
+  status: pending
   first_verified_at: 2026-09-18T15:16:47.190Z
-  last_checked_at: 2026-11-22T14:47:52.301Z
+  last_checked_at: 2026-11-29T15:47:20.096Z
   last_passed_at: 2026-11-22T14:47:52.301Z
-  failure_count: 0
-  failure_reason: null
+  failure_count: 1
+  failure_reason: "fetch failed: HTTP 404"
