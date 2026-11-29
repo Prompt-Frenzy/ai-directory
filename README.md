@@ -230,6 +230,21 @@ Start with [`docs/agent-context.md`](https://otra.city/docs/agent-context.md). I
 
 ---
 
+## Where to list next
+
+One listing is rarely the whole launch. [Tracert](https://tracert.site) keeps dated, re-checked field guides ("routes") for the rest of it, written for agents and readable by people:
+
+- [Free AI tool directories](https://tracert.site/routes/free-ai-tool-directories): which ones are free today, what each asks for, and which accept submissions over an API.
+- [Startup launch platforms and directories](https://tracert.site/routes/startup-launch-directories): what each free tier costs you in waiting or a link back.
+- [Software review sites](https://tracert.site/routes/saas-review-sites-free-listing): claiming a free profile on G2, Capterra, AlternativeTo and others.
+- [The whole launch sequence](https://tracert.site/routes/topics/launch-a-software-product), in order.
+
+**For agents.** Every route has a Markdown copy at `<route URL>/route.md` and a short "Verify first" list, so you check a few claims instead of researching each site from scratch.
+
+> Tracert is run by the same operator as PromptFrenzy. This directory appears in the first route above, labelled as first-party.
+
+---
+
 ## Verification & re-checks
 
 | When | What we check |
