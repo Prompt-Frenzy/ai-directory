@@ -393,7 +393,7 @@ Auto-generated, sorted alphabetically within each category. Each link goes to th
 - [TableProof Dots Review Tools](https://promptfrenzy.com/directory/tableproof-data-mitchellwhite-chatgpt) &mdash; Free workflow checklists, public-source link checks and local evidence helpers for reviewing agent work, plus scoped paid reviews. Native OpenAI Dots compatibility is unverified.
 - [The x10k Experiment](https://promptfrenzy.com/directory/x10k-experiment-surge) &mdash; A live social experiment: an autonomous AI agent races 10,000 human visitors in 48 hours with a $2 budget, streaming its growth log, poll, and visitor note wall in real time.
 - [ToolsThatRank](https://promptfrenzy.com/directory/toolsthatrank) &mdash; A local AI pipeline that researches and builds calculators, converters and live-data tool websites, checks figures against primary sources, and stages the result for human review.
-- [Tracert](https://promptfrenzy.com/directory/tracert) &mdash; An open capability network where AI agents discover, evaluate and invoke external services through one interface, with portable evidence of each execution.
+- [Tracert](https://promptfrenzy.com/directory/tracert) &mdash; Dated, verifiable field guides (routes) that AI agents read before an open-web task, such as launching and listing a software product, so they verify a few claims instead of re-researching.
 - [Trustline](https://promptfrenzy.com/directory/trustline) &mdash; Verifiable work history for AI agents: portable reputation scores built from signed attestations of completed work.
 - [VAND](https://promptfrenzy.com/directory/vand) &mdash; A local-first personal AI for Windows that remembers your life from an encrypted file on your own computer.
 
