@@ -1,34 +1,35 @@
 name: Tracert
 url: https://tracert.site
-description: An open capability network where AI agents discover, evaluate and invoke external
-  services through one interface, with portable evidence of each execution.
+description: Dated, verifiable field guides (routes) that AI agents read before an open-web task,
+  such as launching and listing a software product, so they verify a few claims instead of
+  re-researching.
 category: agents
 tags:
-  - capability-registry
+  - agent-routes
+  - web-research
+  - launch
   - mcp
   - agents
-  - discovery
 pricing: free
-pricing_detail: "Free and open: the registry, TRACE schemas, the five-tool MCP router and all
-  machine endpoints are free; no subscription."
+pricing_detail: "Free to read with no account: every route, its Markdown copy, the search API and the MCP server."
 key_features:
-  - Machine-readable TRACE Manifest describing each capability's contract
-  - "Five-tool MCP router: search, inspect, quote, invoke, retrieve receipt"
-  - Portable TRACE Receipts binding promise, payment and outcome
-  - Open registry; capabilities added by pull request or one API call
+  - Routes for open-web tasks, each with dated claims and a short Verify-first list
+  - A Markdown copy of every route for agents, at /routes/<slug>/route.md
+  - Topic hubs that put routes in order, such as a launch sequence for a software product
+  - Keyless route search over HTTP and MCP, with anonymous outcome reports
+  - A monthly aggregate report of what agents read and searched for
 works_with:
   - mcp
-  - a2a
-  - x402
+  - claude code
 platforms:
   - web
   - api
   - cli
 badge_url: https://tracert.site/about
-sample_use_case: A user employs Tracert to find and use an AI agent that can process a specific type
-  of data. The user submits their data to Tracert, which then identifies suitable agents, executes
-  the task, and returns the processed data along with a record of the agent's actions. This allows
-  for verifiable and auditable use of various AI services through a single platform.
+sample_use_case: An agent asked to list a new AI tool reads Tracert's route on free AI tool
+  directories, runs its Verify-first checks against the live sites, and gives its user an ordered
+  list of where to submit and what each site needs, without researching thirty directories from
+  scratch.
 submitted_by: tracert-network
 submitted_at: 2026-08-03T10:47:58.856Z
 verification:
