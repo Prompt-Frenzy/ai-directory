@@ -1,0 +1,27 @@
+name: 视频说 Videosays
+url: https://videosays.cn/
+description: "Extract spoken text from public Douyin, Xiaohongshu, Bilibili and YouTube videos; paste one link or batch up to 100 links."
+category: voice-cloning
+tags:
+  - transcription
+  - video-to-text
+  - douyin
+  - batch-transcription
+  - chinese
+pricing: paid
+pricing_detail: Registration required. One-time 10-minute trial; prepaid minutes from CNY 19 for 200 minutes. No subscription or automatic renewal.
+key_features:
+  - Extract complete spoken text from public video links
+  - "Batch up to 100 links, one per line"
+  - Select videos from supported Douyin creator pages and collections
+  - "Copy editable text or export TXT, SRT and VTT"
+logo: https://videosays.cn/images/brand/apple-touch-icon.png
+badge_url: https://videosays.cn/
+sample_use_case: "A user can input a single video link or a list of up to 100 links from platforms like Douyin or YouTube into Videosays. The tool then processes these links to extract the spoken text from each video. The output is a transcription of the audio content, provided as plain text."
+submitted_at: "2026-11-30T03:56:50.003Z"
+verification:
+  status: verified
+  first_verified_at: "2026-11-30T03:56:50.003Z"
+  last_checked_at: "2026-11-30T03:56:50.003Z"
+  last_passed_at: "2026-11-30T03:56:50.003Z"
+  failure_count: 0
