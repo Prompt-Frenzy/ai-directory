@@ -21,7 +21,7 @@ sample_use_case: A user looking for a specific type of AI tool can navigate Publ
   prompts for their projects.
 submitted_at: 2026-10-03T19:42:41.468Z
 verification:
-  status: failed
+  status: removed
   first_verified_at: 2026-10-03T19:42:41.468Z
   last_checked_at: 2026-11-29T15:47:41.604Z
   last_passed_at: 2026-10-11T13:18:21.526Z
@@ -29,3 +29,5 @@ verification:
   failure_reason: no anchor with href starting https://www.promptfrenzy.com/directory or
     https://promptfrenzy.com/directory
   failed_at: 2026-11-01T13:42:28.923Z
+  removed_at: 2026-12-02T01:07:05.039Z
+  removal_reason: badge-failure

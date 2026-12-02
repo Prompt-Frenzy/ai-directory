@@ -1,6 +1,7 @@
 name: LobbyClip
 url: https://www.lobbyclip.com/
-description: "LobbyClip turns two photos of friends, couples or pets into stylized hotel-lobby encounter videos, with MP4 downloads."
+description: LobbyClip turns two photos of friends, couples or pets into stylized hotel-lobby
+  encounter videos, with MP4 downloads.
 category: video-generation
 tags:
   - photo-to-video
@@ -8,20 +9,25 @@ tags:
   - mp4
   - pets
 pricing: paid
-pricing_detail: "Prepaid packs from US$4.99; no subscription. Google sign-in includes one lifetime 3-second 480p trial, available 16:00–10:00 next day Beijing time (UTC+8)."
+pricing_detail: Prepaid packs from US$4.99; no subscription. Google sign-in includes one lifetime
+  3-second 480p trial, available 16:00–10:00 next day Beijing time (UTC+8).
 key_features:
   - Create stylized hotel-lobby encounter videos from two photos
-  - "Support friends, couples and pet photos"
+  - Support friends, couples and pet photos
   - Generate 1–15 second videos at 480p or 720p
   - Download videos as MP4
   - Choose from three aspect ratios
 logo: https://www.lobbyclip.com/logo.svg
 badge_url: https://www.lobbyclip.com/
-sample_use_case: "A user uploads two distinct photos, for example, one of a person and another of their pet. LobbyClip then generates a short video depicting a stylized encounter between the subjects of the two photos in a hotel lobby setting. The user can download this video as an MP4 file."
-submitted_at: "2026-12-01T14:47:04.755Z"
+sample_use_case: A user uploads two distinct photos, for example, one of a person and another of
+  their pet. LobbyClip then generates a short video depicting a stylized encounter between the
+  subjects of the two photos in a hotel lobby setting. The user can download this video as an MP4
+  file.
+submitted_at: 2026-12-01T14:47:04.755Z
 verification:
   status: verified
-  first_verified_at: "2026-12-01T14:47:04.755Z"
-  last_checked_at: "2026-12-01T14:47:04.755Z"
-  last_passed_at: "2026-12-01T14:47:04.755Z"
+  first_verified_at: 2026-12-01T14:47:04.755Z
+  last_checked_at: 2026-12-02T01:07:01.253Z
+  last_passed_at: 2026-12-02T01:07:01.253Z
   failure_count: 0
+  failure_reason: null
