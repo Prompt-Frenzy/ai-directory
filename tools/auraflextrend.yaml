@@ -1,0 +1,19 @@
+name: AuraFlexTrend
+url: https://auraflextrend.starvideo.site/
+description: "Preview a portrait and plan a five-second monochrome flex video with framing and shot guides; previews and guides are free, while new renders and checkout are paused."
+category: video-generation
+tags:
+  - portrait-preview
+  - video-planning
+  - monochrome
+  - fitness
+pricing: freemium
+badge_url: https://auraflextrend.starvideo.site/directories
+sample_use_case: "A user uploads a portrait photo to AuraFlexTrend to see how it would appear in a five-second monochrome flex video. The tool provides framing suggestions and shot guides, allowing the user to plan their video's composition. This helps users visualize their content before committing to a full video render."
+submitted_at: "2026-12-02T06:22:58.901Z"
+verification:
+  status: verified
+  first_verified_at: "2026-12-02T06:22:58.901Z"
+  last_checked_at: "2026-12-02T06:22:58.901Z"
+  last_passed_at: "2026-12-02T06:22:58.901Z"
+  failure_count: 0
