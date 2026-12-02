@@ -1,0 +1,23 @@
+name: Vero
+url: https://verohomework.com/practice-coin?from=promptfrenzy
+description: "Vero helps students review practice questions in desktop Chrome, consult their course notes and recall saved corrections. Try an independent coin-flip challenge in your browser."
+category: productivity
+tags:
+  - education
+  - study
+  - chrome-extension
+  - practice-questions
+pricing: freemium
+pricing_detail: Ten free answers. Optional monthly access costs $6.99 USD.
+platforms:
+  - browser-extension
+logo: https://verohomework.com/vero.png
+badge_url: https://verohomework.com/practice-coin
+sample_use_case: "A student preparing for an exam can use Vero to review practice questions directly within their Chrome browser. As they encounter a question, they can access their saved course notes and previous corrections without leaving the practice environment. This allows for immediate reference and reinforcement of learning points."
+submitted_at: "2026-12-02T17:50:21.357Z"
+verification:
+  status: verified
+  first_verified_at: "2026-12-02T17:50:21.357Z"
+  last_checked_at: "2026-12-02T17:50:21.357Z"
+  last_passed_at: "2026-12-02T17:50:21.357Z"
+  failure_count: 0
