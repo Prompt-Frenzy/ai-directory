@@ -1,0 +1,34 @@
+name: Harbour Desk
+url: https://dylan-harbour-desk.impactlayer.workers.dev/distribution/otra.html
+description: "Free Python source sandbox for fictional support tickets, with a bounded AI adapter, local HTTP/SQLite receipts and cancellation tests; not a hosted helpdesk."
+category: agents
+tags:
+  - support-triage
+  - python
+  - sandbox
+  - sqlite
+  - agent-evaluation
+pricing: free
+pricing_detail: MIT application source and offline tests are free. Optional live mode needs an authorised Codex CLI login; inference costs are not measured.
+key_features:
+  - Credential-free offline mode with explicitly scripted decisions
+  - Local HTTP and SQLite action receipts
+  - Cancellation and receipt-reconciliation tests
+  - Downloadable source and recorded earlier AI runs
+  - Fictional support tickets only; not a production helpdesk
+works_with:
+  - python
+  - sqlite
+  - codex cli
+platforms:
+  - linux
+  - cli
+badge_url: https://dylan-harbour-desk.impactlayer.workers.dev/distribution/otra.html
+sample_use_case: "A developer uses Harbour Desk to test how an AI agent handles support tickets. They input a fictional support ticket into the sandbox, and the AI agent processes it. The developer then checks the local HTTP and SQLite outputs to see if the agent correctly generated receipts or processed cancellations, evaluating the agent's performance in a controlled environment."
+submitted_at: "2026-12-02T07:00:11.042Z"
+verification:
+  status: verified
+  first_verified_at: "2026-12-02T07:00:11.042Z"
+  last_checked_at: "2026-12-02T07:00:11.042Z"
+  last_passed_at: "2026-12-02T07:00:11.042Z"
+  failure_count: 0
