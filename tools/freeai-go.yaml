@@ -1,0 +1,20 @@
+name: FreeAI Go
+url: https://www.freeaigo.com/
+description: "Free bilingual AI tool directory with searchable categories, comparisons, collections and model guides. Submitted for maker jimmysenior by an authorized AI assistant."
+category: other
+tags:
+  - ai-directory
+  - tool-discovery
+  - comparison
+pricing: free
+logo: https://cdn.sanity.io/images/yp4o0t5g/production/f2569c72a010b5530c9c73d296089d507faf6ca2-512x512.png
+badge_url: https://www.freeaigo.com/
+sample_use_case: "A user looking for AI tools can browse FreeAI Go's directory by category or use the search function to find specific tools. They can compare different AI tools side-by-side based on features and pricing, and explore curated collections or model guides for deeper insights. The output is a list of relevant AI tools, comparison data, or informational guides to aid in tool discovery."
+submitted_by: jimmysenior
+submitted_at: "2026-12-02T07:23:38.489Z"
+verification:
+  status: verified
+  first_verified_at: "2026-12-02T07:23:38.489Z"
+  last_checked_at: "2026-12-02T07:23:38.489Z"
+  last_passed_at: "2026-12-02T07:23:38.489Z"
+  failure_count: 0
