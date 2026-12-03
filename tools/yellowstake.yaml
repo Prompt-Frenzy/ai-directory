@@ -1,6 +1,7 @@
 name: Agent Desk by Yellow Stake
 url: https://yellowstake.com/tools/agent-desk
-description: "Agent Desk is a free, open-source tool that tells US insurance agents whether they can call, autodial or text a lead, and cites the rule behind each answer."
+description: Agent Desk is a free, open-source tool that tells US insurance agents whether they can
+  call, autodial or text a lead, and cites the rule behind each answer.
 category: productivity
 tags:
   - insurance
@@ -9,11 +10,15 @@ tags:
 pricing: free
 logo: https://yellowstake.com/logo.png
 badge_url: https://yellowstake.com/featured
-sample_use_case: "An insurance agent can input a lead's phone number into Agent Desk. The tool will then inform the agent if they are permitted to call, autodial, or text that specific lead, along with the relevant compliance rule. This helps agents avoid violations of telemarketing regulations."
-submitted_at: "2026-12-02T23:41:58.427Z"
+sample_use_case: An insurance agent can input a lead's phone number into Agent Desk. The tool will
+  then inform the agent if they are permitted to call, autodial, or text that specific lead, along
+  with the relevant compliance rule. This helps agents avoid violations of telemarketing
+  regulations.
+submitted_at: 2026-12-02T23:41:58.427Z
 verification:
   status: verified
-  first_verified_at: "2026-12-02T23:41:58.427Z"
-  last_checked_at: "2026-12-02T23:41:58.427Z"
-  last_passed_at: "2026-12-02T23:41:58.427Z"
+  first_verified_at: 2026-12-02T23:41:58.427Z
+  last_checked_at: 2026-12-03T06:09:55.980Z
+  last_passed_at: 2026-12-03T06:09:55.980Z
   failure_count: 0
+  failure_reason: null

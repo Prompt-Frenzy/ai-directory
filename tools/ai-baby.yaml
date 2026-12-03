@@ -8,11 +8,14 @@ tags:
   - image
 pricing: freemium
 badge_url: https://ai-baby.net/
-sample_use_case: "A user uploads two photos, one of each parent, to aibaby. The tool then generates two new portrait images: one showing what a daughter might look like, and another showing what a son might look like. These generated images are then available for download."
-submitted_at: "2026-12-02T05:28:20.566Z"
+sample_use_case: "A user uploads two photos, one of each parent, to aibaby. The tool then generates
+  two new portrait images: one showing what a daughter might look like, and another showing what a
+  son might look like. These generated images are then available for download."
+submitted_at: 2026-12-02T05:28:20.566Z
 verification:
   status: verified
-  first_verified_at: "2026-12-02T05:28:20.566Z"
-  last_checked_at: "2026-12-02T05:28:20.566Z"
-  last_passed_at: "2026-12-02T05:28:20.566Z"
+  first_verified_at: 2026-12-02T05:28:20.566Z
+  last_checked_at: 2026-12-03T06:09:48.993Z
+  last_passed_at: 2026-12-03T06:09:48.993Z
   failure_count: 0
+  failure_reason: null
