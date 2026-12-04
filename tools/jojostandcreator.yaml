@@ -1,28 +1,35 @@
 name: Stand Atlas - JoJo Stand Creator
 url: https://jojostandcreator.com/
-description: "Create JoJo-style portraits, original Stands and editable ability cards from text or permitted adult photos. Paid generation starts at US$0.99, with one-time purchases and no subscription."
+description: Create JoJo-style portraits, original Stands and editable ability cards from text or
+  permitted adult photos. Paid generation starts at US$0.99, with one-time purchases and no
+  subscription.
 category: image-generation
 tags:
   - character-design
   - manga
   - roleplaying
 pricing: paid
-pricing_detail: "Paid, one-time purchases with no subscription: Stand-only US$0.99; portrait US$1.49; you with a Stand US$2.49. Five-use packs US$3.99, US$5.99 and US$9.99 respectively."
+pricing_detail: "Paid, one-time purchases with no subscription: Stand-only US$0.99; portrait
+  US$1.49; you with a Stand US$2.49. Five-use packs US$3.99, US$5.99 and US$9.99 respectively."
 key_features:
   - Create a manga-style character portrait from a permitted adult photo.
   - Generate an original Stand from a text description or pair it with your character.
-  - "Edit the Stand name, ability and six E-A grades on included Stand or duo ability cards."
+  - Edit the Stand name, ability and six E-A grades on included Stand or duo ability cards.
   - Choose Part 7 or classic-inspired artwork in color or black and white.
   - Download PNG artwork; portrait-only images do not include an ability card.
 platforms:
   - web
 logo: https://jojostandcreator.com/apple-touch-icon.png
 badge_url: https://jojostandcreator.com/
-sample_use_case: "A user can input a text description of their desired JoJo's Bizarre Adventure-style character or Stand, or upload an approved photo for stylistic conversion. The tool then generates a unique portrait and an editable ability card detailing the Stand's powers. This allows roleplaying game players to quickly visualize their custom characters and share their abilities."
-submitted_at: "2026-12-04T05:24:14.934Z"
+sample_use_case: A user can input a text description of their desired JoJo's Bizarre Adventure-style
+  character or Stand, or upload an approved photo for stylistic conversion. The tool then generates
+  a unique portrait and an editable ability card detailing the Stand's powers. This allows
+  roleplaying game players to quickly visualize their custom characters and share their abilities.
+submitted_at: 2026-12-04T05:24:14.934Z
 verification:
   status: verified
-  first_verified_at: "2026-12-04T05:24:14.934Z"
-  last_checked_at: "2026-12-04T05:24:14.934Z"
-  last_passed_at: "2026-12-04T05:24:14.934Z"
+  first_verified_at: 2026-12-04T05:24:14.934Z
+  last_checked_at: 2026-12-04T14:17:20.383Z
+  last_passed_at: 2026-12-04T14:17:20.383Z
   failure_count: 0
+  failure_reason: null

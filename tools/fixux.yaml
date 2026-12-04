@@ -15,9 +15,10 @@ sample_use_case: A user provides Fixux with their website URL. The tool then ana
   recommendations for improving the website's user experience and interface.
 submitted_at: 2026-11-27T17:14:14.327Z
 verification:
-  status: verified
+  status: pending
   first_verified_at: 2026-11-27T17:14:14.327Z
-  last_checked_at: 2026-12-03T06:09:52.145Z
+  last_checked_at: 2026-12-04T14:17:18.933Z
   last_passed_at: 2026-12-03T06:09:52.145Z
-  failure_count: 0
-  failure_reason: null
+  failure_count: 1
+  failure_reason: no anchor with href starting https://www.promptfrenzy.com/directory or
+    https://promptfrenzy.com/directory

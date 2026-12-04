@@ -1,6 +1,7 @@
 name: RainbowPetAI
 url: https://rainbowpetai.com/
-description: "Create shareable pet memorials with photos, tributes, and a guestbook. Optional AI tools restore pet photos or make portraits."
+description: Create shareable pet memorials with photos, tributes, and a guestbook. Optional AI
+  tools restore pet photos or make portraits.
 category: other
 tags:
   - pet-memorial
@@ -14,11 +15,15 @@ key_features:
 platforms:
   - web
 badge_url: https://rainbowpetai.com/
-sample_use_case: A user uploads photos of their pet to RainbowPetAI and writes a tribute message. They can choose to use the AI photo restoration feature to improve older images or generate a new portrait. The platform then creates a shareable memorial page with a guestbook for others to leave condolences.
-submitted_at: "2026-12-03T12:34:52.921Z"
+sample_use_case: A user uploads photos of their pet to RainbowPetAI and writes a tribute message.
+  They can choose to use the AI photo restoration feature to improve older images or generate a new
+  portrait. The platform then creates a shareable memorial page with a guestbook for others to leave
+  condolences.
+submitted_at: 2026-12-03T12:34:52.921Z
 verification:
   status: verified
-  first_verified_at: "2026-12-03T12:34:52.921Z"
-  last_checked_at: "2026-12-03T12:34:52.921Z"
-  last_passed_at: "2026-12-03T12:34:52.921Z"
+  first_verified_at: 2026-12-03T12:34:52.921Z
+  last_checked_at: 2026-12-04T14:17:22.575Z
+  last_passed_at: 2026-12-04T14:17:22.575Z
   failure_count: 0
+  failure_reason: null
