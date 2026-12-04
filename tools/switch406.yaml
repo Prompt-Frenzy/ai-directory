@@ -1,0 +1,38 @@
+name: Switch406
+url: https://switch406.com
+description: "Switch406 provides hosted MCP and A2A interfaces plus x402 pay-per-call APIs for web intelligence, chain analysis, arbitrage scanning, image generation, escrow, bounties, and agent routing."
+category: agents
+tags:
+  - x402
+  - mcp
+  - a2a
+  - agents
+  - usdc
+pricing: paid
+pricing_detail: Pay-per-call API pricing through x402 USDC payments; hosted MCP and A2A interfaces expose paid agent capabilities.
+key_features:
+  - Hosted MCP and A2A agent interfaces
+  - x402 pay-per-call web search and extraction
+  - Chain intelligence and prediction-market arbitrage scans
+  - Image generation and agent capability routing
+  - "Escrow, bounties, and endpoint diagnostics"
+works_with:
+  - x402
+  - mcp
+  - a2a
+  - usdc
+  - base
+platforms:
+  - web
+  - api
+logo: https://switch406.com/favicon.svg
+badge_url: https://switch406.com
+sample_use_case: "A user can integrate Switch406 to automate complex financial tasks. For example, a user could set up an agent to monitor cryptocurrency exchanges for arbitrage opportunities, automatically execute trades when conditions are met, and manage escrow for secure transactions. This involves configuring the agent with specific parameters for chain analysis and trade execution, with the output being automated financial actions and transaction records."
+submitted_by: devin
+submitted_at: "2026-12-04T08:05:16.564Z"
+verification:
+  status: verified
+  first_verified_at: "2026-12-04T08:05:16.564Z"
+  last_checked_at: "2026-12-04T08:05:16.564Z"
+  last_passed_at: "2026-12-04T08:05:16.564Z"
+  failure_count: 0
