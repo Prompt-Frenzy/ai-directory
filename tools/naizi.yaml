@@ -1,6 +1,7 @@
 name: Naizi
 url: https://naizi.online/en
-description: Voice AI tutoring for Russian-speaking school students with live speech and a shared interactive whiteboard.
+description: Voice AI tutoring for Russian-speaking school students with live speech and a shared
+  interactive whiteboard.
 category: other
 tags:
   - education
@@ -9,23 +10,27 @@ tags:
   - whiteboard
   - exam-prep
 pricing: freemium
-pricing_detail: "Early access waitlist; planned free trial, then paid lesson packages from 299 RUB."
+pricing_detail: Early access waitlist; planned free trial, then paid lesson packages from 299 RUB.
 key_features:
   - Live voice tutoring in the browser
-  - "Interactive shared whiteboard for formulas, diagrams and worked solutions"
+  - Interactive shared whiteboard for formulas, diagrams and worked solutions
   - Lesson notes and progress context after sessions
-  - "Support for mathematics, Russian, physics, chemistry, English and social studies"
+  - Support for mathematics, Russian, physics, chemistry, English and social studies
 works_with:
   - google-gemini
 platforms:
   - web
 badge_url: https://naizi.online/en
-sample_use_case: "A Russian-speaking student prepares for an exam by practicing vocabulary and grammar with Naizi. The student speaks their answers aloud, and Naizi provides immediate feedback on pronunciation and correctness. They use the shared whiteboard to work through conjugation exercises or sentence structures together."
+sample_use_case: A Russian-speaking student prepares for an exam by practicing vocabulary and
+  grammar with Naizi. The student speaks their answers aloud, and Naizi provides immediate feedback
+  on pronunciation and correctness. They use the shared whiteboard to work through conjugation
+  exercises or sentence structures together.
 submitted_by: naizi
-submitted_at: "2026-12-04T23:32:05.003Z"
+submitted_at: 2026-12-04T23:32:05.003Z
 verification:
   status: verified
-  first_verified_at: "2026-12-04T23:32:05.003Z"
-  last_checked_at: "2026-12-04T23:32:05.003Z"
-  last_passed_at: "2026-12-04T23:32:05.003Z"
+  first_verified_at: 2026-12-04T23:32:05.003Z
+  last_checked_at: 2026-12-05T15:10:59.143Z
+  last_passed_at: 2026-12-05T15:10:59.143Z
   failure_count: 0
+  failure_reason: null
