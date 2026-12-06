@@ -1,0 +1,18 @@
+name: Travel Itinerary Template AI Planner
+url: https://travelitinerarytemplate.org/ai-planner/
+description: "Create a day-by-day trip draft from your destination, trip length, pace, and interests, then adapt it in editable itinerary templates."
+category: productivity
+tags:
+  - travel-planning
+  - itinerary
+  - trip-planning
+pricing: freemium
+badge_url: https://travelitinerarytemplate.org/ai-planner/
+sample_use_case: "A user planning a vacation enters their destination, trip duration, desired pace, and specific interests into the AI planner. The tool then generates a preliminary day-by-day itinerary draft, which the user can then modify and refine within editable templates. This allows for quick creation of a structured trip plan that can be customized."
+submitted_at: "2026-12-06T03:58:33.028Z"
+verification:
+  status: verified
+  first_verified_at: "2026-12-06T03:58:33.028Z"
+  last_checked_at: "2026-12-06T03:58:33.028Z"
+  last_passed_at: "2026-12-06T03:58:33.028Z"
+  failure_count: 0
