@@ -38,10 +38,11 @@ sample_use_case: A user can integrate Switch406 to automate complex financial ta
 submitted_by: devin
 submitted_at: 2026-12-04T08:05:16.564Z
 verification:
-  status: pending
+  status: failed
   first_verified_at: 2026-12-04T08:05:16.564Z
-  last_checked_at: 2026-12-06T15:11:14.778Z
+  last_checked_at: 2026-12-06T15:54:39.310Z
   last_passed_at: 2026-12-04T14:17:22.663Z
-  failure_count: 2
+  failure_count: 3
   failure_reason: no anchor with href starting https://www.promptfrenzy.com/directory or
     https://promptfrenzy.com/directory
+  failed_at: 2026-12-06T15:54:39.310Z

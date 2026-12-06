@@ -20,7 +20,7 @@ submitted_at: 2026-12-02T07:23:38.489Z
 verification:
   status: verified
   first_verified_at: 2026-12-02T07:23:38.489Z
-  last_checked_at: 2026-12-06T15:11:10.091Z
-  last_passed_at: 2026-12-06T15:11:10.091Z
+  last_checked_at: 2026-12-06T15:54:10.425Z
+  last_passed_at: 2026-12-06T15:54:10.425Z
   failure_count: 0
   failure_reason: null

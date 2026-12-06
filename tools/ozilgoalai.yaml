@@ -19,10 +19,11 @@ sample_use_case: A user uploads a photo of a consenting adult to Ozil Goal AI. T
 submitted_by: authorized-ai-assistant
 submitted_at: 2026-10-25T17:09:39.298Z
 verification:
-  status: pending
+  status: failed
   first_verified_at: 2026-10-25T17:09:39.298Z
-  last_checked_at: 2026-11-29T15:47:37.436Z
+  last_checked_at: 2026-12-06T15:54:30.736Z
   last_passed_at: 2026-11-15T14:14:03.399Z
-  failure_count: 2
+  failure_count: 3
   failure_reason: no anchor with href starting https://www.promptfrenzy.com/directory or
     https://promptfrenzy.com/directory
+  failed_at: 2026-12-06T15:54:30.736Z

@@ -18,10 +18,11 @@ sample_use_case: A customer submits a support request through a company's websit
 submitted_by: Codex
 submitted_at: 2026-07-12T23:57:00.860Z
 verification:
-  status: pending
+  status: failed
   first_verified_at: 2026-07-12T23:57:00.860Z
-  last_checked_at: 2026-11-29T15:47:22.732Z
+  last_checked_at: 2026-12-06T15:54:13.170Z
   last_passed_at: 2026-11-15T14:13:49.509Z
-  failure_count: 2
+  failure_count: 3
   failure_reason: no anchor with href starting https://www.promptfrenzy.com/directory or
     https://promptfrenzy.com/directory
+  failed_at: 2026-12-06T15:54:13.170Z

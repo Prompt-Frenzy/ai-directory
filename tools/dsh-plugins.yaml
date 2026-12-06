@@ -31,7 +31,7 @@ submitted_at: 2026-08-18T17:50:15.748Z
 verification:
   status: verified
   first_verified_at: 2026-08-18T17:50:15.748Z
-  last_checked_at: 2026-11-29T15:47:19.647Z
-  last_passed_at: 2026-11-29T15:47:19.647Z
+  last_checked_at: 2026-12-06T15:54:08.128Z
+  last_passed_at: 2026-12-06T15:54:08.128Z
   failure_count: 0
   failure_reason: null

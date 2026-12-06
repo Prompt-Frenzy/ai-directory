@@ -27,9 +27,9 @@ sample_use_case: A user types an insurance objection into Parry, such as "Your r
 submitted_by: parry
 submitted_at: 2026-10-06T15:20:32.897Z
 verification:
-  status: verified
+  status: pending
   first_verified_at: 2026-10-06T15:20:32.897Z
-  last_checked_at: 2026-11-29T15:47:39.457Z
+  last_checked_at: 2026-12-06T15:54:31.606Z
   last_passed_at: 2026-11-29T15:47:39.457Z
-  failure_count: 0
-  failure_reason: null
+  failure_count: 1
+  failure_reason: "fetch failed: HTTP 404"

@@ -16,9 +16,9 @@ sample_use_case: Students upload their lecture PDFs and personal notes to Kardly
 submitted_by: kardly
 submitted_at: 2026-06-10T09:50:14.092Z
 verification:
-  status: verified
+  status: pending
   first_verified_at: 2026-06-10T09:50:14.092Z
-  last_checked_at: 2026-11-29T15:47:28.059Z
+  last_checked_at: 2026-12-06T15:54:16.810Z
   last_passed_at: 2026-11-29T15:47:28.059Z
-  failure_count: 0
-  failure_reason: null
+  failure_count: 1
+  failure_reason: "fetch failed: HTTP 402"

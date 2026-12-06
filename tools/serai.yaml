@@ -31,9 +31,10 @@ sample_use_case: A user creates a web page with an invitation for an AI agent to
 submitted_by: sajjaddadashpour
 submitted_at: 2026-09-11T06:18:52.306Z
 verification:
-  status: verified
+  status: pending
   first_verified_at: 2026-09-11T06:18:52.306Z
-  last_checked_at: 2026-11-29T15:47:45.595Z
+  last_checked_at: 2026-12-06T15:54:36.946Z
   last_passed_at: 2026-11-29T15:47:45.595Z
-  failure_count: 0
-  failure_reason: null
+  failure_count: 1
+  failure_reason: no anchor with href starting https://www.promptfrenzy.com/directory or
+    https://promptfrenzy.com/directory

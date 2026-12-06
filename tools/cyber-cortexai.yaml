@@ -12,9 +12,10 @@ sample_use_case: A cybersecurity professional uses Cortex Cyber to assess networ
   strengthening the system's defenses.
 submitted_at: 2026-11-25T04:19:44.958Z
 verification:
-  status: pending
+  status: failed
   first_verified_at: 2026-11-25T04:19:44.958Z
-  last_checked_at: 2026-12-02T01:06:57.310Z
+  last_checked_at: 2026-12-06T15:54:05.630Z
   last_passed_at: 2026-11-29T15:47:17.492Z
-  failure_count: 2
-  failure_reason: "fetch failed: HTTP 502"
+  failure_count: 3
+  failure_reason: "fetch failed: fetch failed"
+  failed_at: 2026-12-06T15:54:05.630Z

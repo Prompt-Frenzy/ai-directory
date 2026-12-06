@@ -28,9 +28,10 @@ sample_use_case: A user integrates the Seedance API into their content creation 
   returns a cinematic video file, which the user can incorporate into their project.
 submitted_at: 2026-10-25T02:30:17.669Z
 verification:
-  status: pending
+  status: failed
   first_verified_at: 2026-10-25T02:30:17.669Z
-  last_checked_at: 2026-11-29T15:47:42.928Z
+  last_checked_at: 2026-12-06T15:54:35.414Z
   last_passed_at: 2026-11-15T14:14:07.649Z
-  failure_count: 2
+  failure_count: 3
   failure_reason: anchor has rel=nofollow
+  failed_at: 2026-12-06T15:54:35.414Z

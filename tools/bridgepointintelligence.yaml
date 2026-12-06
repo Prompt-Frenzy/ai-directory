@@ -29,7 +29,7 @@ submitted_at: 2026-08-23T22:53:06.767Z
 verification:
   status: pending
   first_verified_at: 2026-08-23T22:53:06.767Z
-  last_checked_at: 2026-11-29T15:47:15.692Z
+  last_checked_at: 2026-12-06T15:54:03.738Z
   last_passed_at: 2026-11-22T14:47:50.307Z
-  failure_count: 1
+  failure_count: 2
   failure_reason: "fetch failed: HTTP 404"

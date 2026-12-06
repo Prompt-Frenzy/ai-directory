@@ -16,8 +16,8 @@ submitted_at: 2026-11-11T12:19:51.971Z
 verification:
   status: failed
   first_verified_at: 2026-11-11T12:19:51.971Z
-  last_checked_at: 2026-11-29T15:47:17.663Z
+  last_checked_at: 2026-12-06T15:54:05.967Z
   last_passed_at: 2026-11-11T13:30:00.800Z
-  failure_count: 9
+  failure_count: 10
   failure_reason: anchor has rel=nofollow
   failed_at: 2026-11-14T12:55:50.067Z
