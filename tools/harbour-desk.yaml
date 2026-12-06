@@ -34,7 +34,7 @@ submitted_at: 2026-12-02T07:00:11.042Z
 verification:
   status: verified
   first_verified_at: 2026-12-02T07:00:11.042Z
-  last_checked_at: 2026-12-05T15:10:56.135Z
-  last_passed_at: 2026-12-05T15:10:56.135Z
+  last_checked_at: 2026-12-06T15:11:10.337Z
+  last_passed_at: 2026-12-06T15:11:10.337Z
   failure_count: 0
   failure_reason: null
