@@ -1,6 +1,7 @@
 name: MomentRescue
 url: https://momentrescue.com/
-description: "MomentRescue repairs closed eyes using a reference photo, reduces glare on glasses, and offers tools for removing shadows and unwanted people."
+description: MomentRescue repairs closed eyes using a reference photo, reduces glare on glasses, and
+  offers tools for removing shadows and unwanted people.
 category: image-generation
 tags:
   - photo-editing
@@ -8,11 +9,14 @@ tags:
   - photo-repair
 pricing: freemium
 badge_url: https://momentrescue.com/about
-sample_use_case: "A user uploads a group photo where one person's eyes are closed. They then upload a separate photo of that same person with their eyes open. MomentRescue uses the open-eyed reference to seamlessly replace the closed eyes in the original photo, creating a natural-looking composite."
-submitted_at: "2026-12-07T14:45:53.220Z"
+sample_use_case: A user uploads a group photo where one person's eyes are closed. They then upload a
+  separate photo of that same person with their eyes open. MomentRescue uses the open-eyed reference
+  to seamlessly replace the closed eyes in the original photo, creating a natural-looking composite.
+submitted_at: 2026-12-07T14:45:53.220Z
 verification:
   status: verified
-  first_verified_at: "2026-12-07T14:45:53.220Z"
-  last_checked_at: "2026-12-07T14:45:53.220Z"
-  last_passed_at: "2026-12-07T14:45:53.220Z"
+  first_verified_at: 2026-12-07T14:45:53.220Z
+  last_checked_at: 2026-12-07T18:22:49.563Z
+  last_passed_at: 2026-12-07T18:22:49.563Z
   failure_count: 0
+  failure_reason: null
