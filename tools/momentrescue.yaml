@@ -14,9 +14,10 @@ sample_use_case: A user uploads a group photo where one person's eyes are closed
   to seamlessly replace the closed eyes in the original photo, creating a natural-looking composite.
 submitted_at: 2026-12-07T14:45:53.220Z
 verification:
-  status: verified
+  status: pending
   first_verified_at: 2026-12-07T14:45:53.220Z
-  last_checked_at: 2026-12-08T17:36:59.701Z
+  last_checked_at: 2026-12-09T19:55:04.601Z
   last_passed_at: 2026-12-08T17:36:59.701Z
-  failure_count: 0
-  failure_reason: null
+  failure_count: 1
+  failure_reason: no anchor with href starting https://www.promptfrenzy.com/directory or
+    https://promptfrenzy.com/directory
