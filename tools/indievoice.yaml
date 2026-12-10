@@ -1,0 +1,33 @@
+name: IndieVoice
+url: https://indievoice.app/
+description: IndieVoice is a startup directory where founders publish interviews and give peer
+  feedback, with Claude scoring how useful written feedback is.
+category: other
+tags:
+  - startup-directory
+  - founder-interviews
+  - peer-feedback
+  - ai-scoring
+pricing: freemium
+pricing_detail: Free reviewed listings require a short founder interview, a badge on the product
+  site, and peer feedback on another startup. Paid promotion is optional.
+key_features:
+  - Discover indie products through published founder interviews
+  - Give and receive structured peer feedback
+  - Score written feedback for usefulness with Claude
+  - Prepare an interview and manage a submission through a documented agent API
+works_with:
+  - claude
+platforms:
+  - web
+  - api
+logo: https://indievoice.app/icon.svg
+badge_url: https://indievoice.app/
+submitted_at: 2026-12-10T23:28:26.579Z
+verification:
+  last_checked_at: 2026-12-10T23:28:26.579Z
+  status: verified
+  last_passed_at: 2026-12-10T23:28:26.579Z
+  first_verified_at: 2026-12-10T23:28:26.579Z
+  failure_count: 0
+  failure_reason: null
