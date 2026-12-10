@@ -1,6 +1,7 @@
 name: HireVueGames
 url: https://hirevuegames.com/
-description: "Practise game-based hiring assessments and timed video interviews, with optional transcription and structured feedback on answers."
+description: Practise game-based hiring assessments and timed video interviews, with optional
+  transcription and structured feedback on answers.
 category: other
 tags:
   - interview-practice
@@ -8,11 +9,14 @@ tags:
   - assessment
 pricing: freemium
 badge_url: https://hirevuegames.com/
-sample_use_case: "A job candidate prepares for an interview by using HireVueGames. They complete a timed video interview simulation, answering common interview questions. The tool provides a transcript of their responses and structured feedback on their delivery and content."
-submitted_at: "2026-12-10T01:17:29.597Z"
+sample_use_case: A job candidate prepares for an interview by using HireVueGames. They complete a
+  timed video interview simulation, answering common interview questions. The tool provides a
+  transcript of their responses and structured feedback on their delivery and content.
+submitted_at: 2026-12-10T01:17:29.597Z
 verification:
   status: verified
-  first_verified_at: "2026-12-10T01:17:29.597Z"
-  last_checked_at: "2026-12-10T01:17:29.597Z"
-  last_passed_at: "2026-12-10T01:17:29.597Z"
+  first_verified_at: 2026-12-10T01:17:29.597Z
+  last_checked_at: 2026-12-10T21:55:36.380Z
+  last_passed_at: 2026-12-10T21:55:36.380Z
   failure_count: 0
+  failure_reason: null
