@@ -1,0 +1,28 @@
+name: Open Plant Data Plant Finder
+url: https://www.openplantdata.com/plant-finder
+description: "Open Plant Data Plant Finder searches plant ranges using natural language and structured plant information for garden centers, growers and plant retailers."
+category: other
+tags:
+  - plant-search
+  - horticulture
+  - semantic-search
+  - plant-data
+pricing: subscription
+pricing_detail: "Plant Finder is included from Bronze at $175 per month. API access from Silver at $300 per month. Paid commercial subscription, no free product tier."
+key_features:
+  - Natural-language search across a plant range
+  - Plant Finder widget for customer-facing websites
+  - Search using structured plant information
+  - Licensed plant photos and data on eligible plans
+platforms:
+  - web
+logo: https://www.openplantdata.com/source-assets/oOvxW6ctf9HajPwXlHoECon4RFQ.png
+badge_url: https://www.openplantdata.com/linkpartners
+sample_use_case: "A garden center employee needs to find all drought-tolerant, deer-resistant shrubs that grow well in USDA Zone 7. They input these criteria into the Plant Finder. The tool returns a list of suitable plants, including their botanical names, common names, and availability from various growers."
+submitted_at: "2026-12-10T19:33:57.914Z"
+verification:
+  status: verified
+  first_verified_at: "2026-12-10T19:33:57.914Z"
+  last_checked_at: "2026-12-10T19:33:57.914Z"
+  last_passed_at: "2026-12-10T19:33:57.914Z"
+  failure_count: 0
