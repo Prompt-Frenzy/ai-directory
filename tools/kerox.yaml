@@ -1,6 +1,8 @@
 name: Kerox
 url: https://www.kerox.ai
-description: "Pay-as-you-go platform for AI image and video generation. One HTTP API and a browser Studio give developers 25+ models (nano banana, Kling, Veo, Seedance, Wan) at prices below official rates."
+description: Pay-as-you-go platform for AI image and video generation. One HTTP API and a browser
+  Studio give developers 25+ models (nano banana, Kling, Veo, Seedance, Wan) at prices below
+  official rates.
 category: image-generation
 tags:
   - ai
@@ -11,15 +13,19 @@ tags:
 pricing: freemium
 key_features:
   - One HTTP API for 25+ image and video models
-  - "Pay-per-second billing, no subscription"
+  - Pay-per-second billing, no subscription
   - Browser Studio with same model access
   - Auto-refunded failed generations
 badge_url: https://www.kerox.ai/
-sample_use_case: "A developer integrates Kerox's API into their e-commerce platform to automatically generate product images. They send a text description of a product, like \"vintage leather handbag, studio lighting, white background,\" to the API. The API returns a high-resolution image of the product, ready for immediate use on the website."
-submitted_at: "2026-12-11T19:00:15.843Z"
+sample_use_case: A developer integrates Kerox's API into their e-commerce platform to automatically
+  generate product images. They send a text description of a product, like "vintage leather handbag,
+  studio lighting, white background," to the API. The API returns a high-resolution image of the
+  product, ready for immediate use on the website.
+submitted_at: 2026-12-11T19:00:15.843Z
 verification:
   status: verified
-  first_verified_at: "2026-12-11T19:00:15.843Z"
-  last_checked_at: "2026-12-11T19:00:15.843Z"
-  last_passed_at: "2026-12-11T19:00:15.843Z"
+  first_verified_at: 2026-12-11T19:00:15.843Z
+  last_checked_at: 2026-12-11T22:49:29.049Z
+  last_passed_at: 2026-12-11T22:49:29.049Z
   failure_count: 0
+  failure_reason: null

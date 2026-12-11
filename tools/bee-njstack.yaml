@@ -1,6 +1,6 @@
 name: BeeAI
 url: https://bee.njstack.com
-description: "AI chat, visual workflows and tool connections in one desktop app."
+description: AI chat, visual workflows and tool connections in one desktop app.
 category: productivity
 tags:
   - ai-workflow
@@ -20,12 +20,16 @@ platforms:
   - windows
 logo: https://bee.njstack.com/pwa-512x512.png
 badge_url: https://bee.njstack.com/
-sample_use_case: "A user can open BeeAI on their desktop and ask it a question. The AI chat provides an answer, and the user can then drag that answer into a visual workflow to connect it with other tools, like a document editor or a project management system. This allows for automated actions based on the AI's output, streamlining tasks directly from their computer."
+sample_use_case: A user can open BeeAI on their desktop and ask it a question. The AI chat provides
+  an answer, and the user can then drag that answer into a visual workflow to connect it with other
+  tools, like a document editor or a project management system. This allows for automated actions
+  based on the AI's output, streamlining tasks directly from their computer.
 submitted_by: wx953999109
-submitted_at: "2026-12-11T17:49:36.785Z"
+submitted_at: 2026-12-11T17:49:36.785Z
 verification:
   status: verified
-  first_verified_at: "2026-12-11T17:49:36.785Z"
-  last_checked_at: "2026-12-11T17:49:36.785Z"
-  last_passed_at: "2026-12-11T17:49:36.785Z"
+  first_verified_at: 2026-12-11T17:49:36.785Z
+  last_checked_at: 2026-12-11T22:49:23.888Z
+  last_passed_at: 2026-12-11T22:49:23.888Z
   failure_count: 0
+  failure_reason: null
