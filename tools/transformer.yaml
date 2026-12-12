@@ -1,0 +1,31 @@
+name: Transformer.gg
+url: https://transformer.gg/?utm_source=promptfrenzy.com&utm_medium=referral&utm_campaign=backlinks&utm_content=listing
+description: Transformer.gg lets brands find creators and book sponsored posts from a dashboard or through an AI agent using MCP.
+category: agents
+tags:
+  - influencer-marketing
+  - sponsored-posts
+  - mcp
+pricing: freemium
+pricing_detail: "Free to join. Creators set their rate and keep all of it. Brands pay a 20% fee included in the price."
+key_features:
+  - "Search for creators by topic, engagement and price"
+  - Send sponsorship offers and track clicks and sales
+  - "Manage campaigns from the dashboard, CLI or REST API"
+works_with:
+  - claude
+  - chatgpt
+platforms:
+  - web
+  - cli
+  - api
+logo: https://transformer.gg/assets/transformer-512.png
+badge_url: https://transformer.gg/badges
+sample_use_case: "A brand manager uses Transformer.gg to find influencers for a new product launch. They input product details and target audience into the platform's AI agent, which then identifies suitable creators and proposes sponsored post campaigns. The manager reviews the proposals and books the desired collaborations directly from the dashboard."
+submitted_at: "2026-12-12T04:21:29.120Z"
+verification:
+  status: verified
+  first_verified_at: "2026-12-12T04:21:29.120Z"
+  last_checked_at: "2026-12-12T04:21:29.120Z"
+  last_passed_at: "2026-12-12T04:21:29.120Z"
+  failure_count: 0
