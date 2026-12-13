@@ -32,7 +32,7 @@ submitted_at: 2026-10-06T20:27:53.276Z
 verification:
   status: verified
   first_verified_at: 2026-10-06T20:27:53.276Z
-  last_checked_at: 2026-12-06T15:53:49.641Z
-  last_passed_at: 2026-12-06T15:53:49.641Z
+  last_checked_at: 2026-12-13T22:05:16.922Z
+  last_passed_at: 2026-12-13T22:05:16.922Z
   failure_count: 0
   failure_reason: null

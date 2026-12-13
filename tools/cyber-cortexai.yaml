@@ -14,8 +14,8 @@ submitted_at: 2026-11-25T04:19:44.958Z
 verification:
   status: failed
   first_verified_at: 2026-11-25T04:19:44.958Z
-  last_checked_at: 2026-12-06T15:54:05.630Z
+  last_checked_at: 2026-12-13T22:05:24.948Z
   last_passed_at: 2026-11-29T15:47:17.492Z
-  failure_count: 3
+  failure_count: 4
   failure_reason: "fetch failed: fetch failed"
   failed_at: 2026-12-06T15:54:05.630Z

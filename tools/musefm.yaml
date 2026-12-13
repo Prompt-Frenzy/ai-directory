@@ -13,7 +13,7 @@ submitted_at: 2026-09-25T08:19:12.926Z
 verification:
   status: verified
   first_verified_at: 2026-09-25T08:19:12.926Z
-  last_checked_at: 2026-12-06T15:54:26.107Z
-  last_passed_at: 2026-12-06T15:54:26.107Z
+  last_checked_at: 2026-12-13T22:05:52.434Z
+  last_passed_at: 2026-12-13T22:05:52.434Z
   failure_count: 0
   failure_reason: null

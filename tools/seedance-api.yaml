@@ -30,8 +30,8 @@ submitted_at: 2026-10-25T02:30:17.669Z
 verification:
   status: failed
   first_verified_at: 2026-10-25T02:30:17.669Z
-  last_checked_at: 2026-12-06T15:54:35.414Z
+  last_checked_at: 2026-12-13T22:06:02.741Z
   last_passed_at: 2026-11-15T14:14:07.649Z
-  failure_count: 3
+  failure_count: 4
   failure_reason: anchor has rel=nofollow
   failed_at: 2026-12-06T15:54:35.414Z

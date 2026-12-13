@@ -25,9 +25,9 @@ logo: https://indievoice.app/icon.svg
 badge_url: https://indievoice.app/
 submitted_at: 2026-12-10T23:28:26.579Z
 verification:
-  last_checked_at: 2026-12-13T20:52:12.132Z
+  last_checked_at: 2026-12-13T22:05:39.524Z
   status: verified
-  last_passed_at: 2026-12-13T20:52:12.132Z
+  last_passed_at: 2026-12-13T22:05:39.524Z
   first_verified_at: 2026-12-10T23:28:26.579Z
   failure_count: 0
   failure_reason: null
