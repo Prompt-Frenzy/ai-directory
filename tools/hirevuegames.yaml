@@ -14,9 +14,10 @@ sample_use_case: A job candidate prepares for an interview by using HireVueGames
   transcript of their responses and structured feedback on their delivery and content.
 submitted_at: 2026-12-10T01:17:29.597Z
 verification:
-  status: verified
+  status: pending
   first_verified_at: 2026-12-10T01:17:29.597Z
-  last_checked_at: 2026-12-12T21:31:01.922Z
+  last_checked_at: 2026-12-13T20:52:11.240Z
   last_passed_at: 2026-12-12T21:31:01.922Z
-  failure_count: 0
-  failure_reason: null
+  failure_count: 1
+  failure_reason: no anchor with href starting https://www.promptfrenzy.com/directory or
+    https://promptfrenzy.com/directory
