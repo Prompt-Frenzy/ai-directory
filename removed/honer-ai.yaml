@@ -30,7 +30,7 @@ sample_use_case: A user can open Honer AI on their Android device and ask it to 
 submitted_by: XONER4
 submitted_at: 2026-10-05T04:52:53.625Z
 verification:
-  status: failed
+  status: removed
   first_verified_at: 2026-10-05T04:52:53.625Z
   last_checked_at: 2026-12-13T22:05:35.121Z
   last_passed_at: 2026-10-25T11:55:07.420Z
@@ -38,3 +38,5 @@ verification:
   failure_reason: no anchor with href starting https://www.promptfrenzy.com/directory or
     https://promptfrenzy.com/directory
   failed_at: 2026-11-15T14:13:49.669Z
+  removed_at: 2026-12-16T01:52:32.787Z
+  removal_reason: badge-failure
