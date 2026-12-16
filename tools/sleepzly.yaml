@@ -1,0 +1,20 @@
+name: Sleepzly
+url: https://sleepzly.com/
+description: "AI-powered sleep and relaxation app with personalized wind-down routines, immersive Sleep Worlds, 200+ sounds, bedtime stories and tools for nighttime wakeups."
+category: other
+tags:
+  - sleep
+  - wellness
+  - relaxation
+  - ai
+  - mobile-app
+pricing: freemium
+badge_url: https://sleepzly.com/
+sample_use_case: "Sleepzly is a mobile application that generates customized nighttime routines based on user-reported sleep habits and preferences. A user inputs their current sleep schedule, stress levels, and preferred auditory environments, and the system produces an individualized wind-down plan combining ambient soundscapes, guided meditations, and stories. The app adapts these audio sessions in real time when users report nighttime wakeups, providing minimalist ambient sound to facilitate a return to sleep."
+submitted_at: "2026-12-16T20:07:17.798Z"
+verification:
+  status: verified
+  first_verified_at: "2026-12-16T20:07:17.798Z"
+  last_checked_at: "2026-12-16T20:07:17.798Z"
+  last_passed_at: "2026-12-16T20:07:17.798Z"
+  failure_count: 0
