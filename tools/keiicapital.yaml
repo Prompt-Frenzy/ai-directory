@@ -1,0 +1,36 @@
+name: KK Capital MCP
+url: https://keiicapital.cn/en/mcp-server
+description: "Free keyless MCP server for China A-share limit-up review archives, ladders, promotion rates, themes and stock history."
+category: data-analysis
+tags:
+  - mcp
+  - a-share
+  - market-data
+  - limit-up
+  - china
+pricing: freemium
+pricing_detail: Public archive and keyless MCP endpoint are free; member workspace features are paid.
+key_features:
+  - Seven read-only MCP tools for post-close A-share review facts
+  - Promotion-rate baselines with sample counts
+  - Theme lifecycle and per-stock limit-up history since October 2021
+  - No signup or API key; streamable HTTP endpoint
+works_with:
+  - claude
+  - chatgpt
+  - cursor
+  - vs code
+  - mcp
+platforms:
+  - web
+  - api
+logo: https://keiicapital.cn/apple-touch-icon.png
+badge_url: https://keiicapital.cn/en/mcp-server
+sample_use_case: "KK Capital MCP is a free data server that connects financial analysis software to China A-share market archives without requiring an API key. Users query the server through compatible AI interfaces to retrieve historical data on daily limit-up stocks, market promotion rates, and prevailing sector themes. The tool processes these requests and outputs structured JSON data or formatted text summaries of stock performance, allowing quantitative researchers and traders to analyze Chinese equity market trends directly within their existing workflows."
+submitted_at: "2026-12-16T09:54:34.330Z"
+verification:
+  status: verified
+  first_verified_at: "2026-12-16T09:54:34.330Z"
+  last_checked_at: "2026-12-16T09:54:34.330Z"
+  last_passed_at: "2026-12-16T09:54:34.330Z"
+  failure_count: 0
