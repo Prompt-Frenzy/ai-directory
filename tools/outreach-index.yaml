@@ -1,0 +1,21 @@
+name: Outreach Index
+url: https://outreach-index.com
+description: "Outreach Index uses AI to analyze public reviews, posts and search data so B2B sales teams can compare outreach tools, prices and account risks."
+category: data-analysis
+tags:
+  - b2b
+  - sales
+  - research
+  - software-comparison
+  - pricing
+pricing: free
+logo: https://outreach-index.com/logo.png
+badge_url: https://outreach-index.com/
+sample_use_case: "Outreach Index processes public reviews, pricing pages, and discussion boards to generate comparative data for B2B sales software buyers. Users enter specific platform names or operational requirements into the search interface. The system returns structured analyses detailing current pricing tiers, user-reported account risks, and feature comparisons. This enables sales operations teams to evaluate technology vendors and select outbound tools using aggregated market data."
+submitted_at: "2026-12-17T13:33:30.772Z"
+verification:
+  status: verified
+  first_verified_at: "2026-12-17T13:33:30.772Z"
+  last_checked_at: "2026-12-17T13:33:30.772Z"
+  last_passed_at: "2026-12-17T13:33:30.772Z"
+  failure_count: 0
