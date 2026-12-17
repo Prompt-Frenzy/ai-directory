@@ -1,6 +1,7 @@
 name: korean-romanize
 url: https://korean-romanize.pages.dev
-description: "Free HTTP and MCP API that converts Korean Hangul text to Revised Romanization, with an optional x402 paid endpoint for agents."
+description: Free HTTP and MCP API that converts Korean Hangul text to Revised Romanization, with an
+  optional x402 paid endpoint for agents.
 category: text-generation
 tags:
   - korean
@@ -11,11 +12,17 @@ tags:
 pricing: freemium
 pricing_detail: Free JSON POST endpoint with no key; x402 endpoint charges 0.002 USDC per request on Base.
 badge_url: https://korean-romanize.pages.dev/
-sample_use_case: "Developers integrate the Korean Romanize API into software applications to automatically convert Hangul text into standard Revised Romanization. Users input raw Korean strings through the HTTP or Model Context Protocol interface, and the service returns the converted Latin alphabet output. This tool is typically used in translation pipelines, database normalization scripts, and localized search indexing systems where automatic phonetic spelling of Korean names or terms is required."
-submitted_at: "2026-12-17T09:59:49.790Z"
+sample_use_case: Developers integrate the Korean Romanize API into software applications to
+  automatically convert Hangul text into standard Revised Romanization. Users input raw Korean
+  strings through the HTTP or Model Context Protocol interface, and the service returns the
+  converted Latin alphabet output. This tool is typically used in translation pipelines, database
+  normalization scripts, and localized search indexing systems where automatic phonetic spelling of
+  Korean names or terms is required.
+submitted_at: 2026-12-17T09:59:49.790Z
 verification:
   status: verified
-  first_verified_at: "2026-12-17T09:59:49.790Z"
-  last_checked_at: "2026-12-17T09:59:49.790Z"
-  last_passed_at: "2026-12-17T09:59:49.790Z"
+  first_verified_at: 2026-12-17T09:59:49.790Z
+  last_checked_at: 2026-12-17T12:19:08.917Z
+  last_passed_at: 2026-12-17T12:19:08.917Z
   failure_count: 0
+  failure_reason: null
