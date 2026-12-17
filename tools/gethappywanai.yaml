@@ -1,0 +1,14 @@
+name: HappyWan AI
+url: https://gethappywanai.com
+description: "Browser video studio: text-to-video and image-to-video up to 45s at 480p-1080p with native audio, powered by Alibaba's Wan model. 16 free credits every day."
+category: video-generation
+pricing: freemium
+badge_url: https://gethappywanai.com
+sample_use_case: "HappyWan AI is a browser-based video generation studio powered by Alibaba's Wan model that allows users to create video content from text prompts or static reference images. Users input descriptions or upload base images directly into the interface to generate video clips up to 45 seconds in length at resolutions ranging from 480p to 1080p, complete with native audio tracks. The platform provides sixteen free daily credits for users to test generation parameters and export completed video files."
+submitted_at: "2026-12-17T03:27:44.531Z"
+verification:
+  status: verified
+  first_verified_at: "2026-12-17T03:27:44.531Z"
+  last_checked_at: "2026-12-17T03:27:44.531Z"
+  last_passed_at: "2026-12-17T03:27:44.531Z"
+  failure_count: 0
