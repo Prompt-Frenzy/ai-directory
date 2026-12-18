@@ -8,6 +8,7 @@ on:
   pull_request:
     paths:
       - "scripts/**"
+      - "README.md"
       - "package.json"
       - "package-lock.json"
       - ".github/workflows/test.yml"
@@ -15,6 +16,7 @@ on:
     branches: [main]
     paths:
       - "scripts/**"
+      - "README.md"
       - "package.json"
       - "package-lock.json"
   workflow_dispatch:
@@ -44,3 +46,6 @@ jobs:
 
       - name: Removal policy (30-day mover)
         run: npm run test:removal-policy
+
+      - name: Optional listing handoff
+        run: node --test scripts/otra-offer.test.mjs
