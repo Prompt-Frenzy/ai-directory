@@ -1,0 +1,35 @@
+name: TokenCDK
+url: https://www.tokencdk.com
+description: "Online store for ChatGPT, Claude, Gemini and Grok subscription top-ups with instant activation code delivery."
+category: other
+tags:
+  - ai-subscriptions
+  - chatgpt
+  - claude
+  - gemini
+  - grok
+pricing: paid
+pricing_detail: "Paid subscription and top-up plans for ChatGPT, Claude, Gemini and Grok; pay per plan with no free tier."
+key_features:
+  - "Buy top-up plans for ChatGPT, Claude, Gemini and Grok in one store"
+  - Receive activation codes automatically in about one minute after payment
+  - Track orders by order number or email
+  - Manage purchases and codes with the Windows desktop client
+works_with:
+  - chatgpt
+  - claude
+  - gemini
+  - grok
+platforms:
+  - web
+  - windows
+logo: https://www.tokencdk.com/apple-touch-icon.png
+badge_url: https://www.tokencdk.com/
+sample_use_case: "Users buy subscription top-up codes and credits for major artificial intelligence platforms including ChatGPT, Claude, Gemini, and Grok through this online storefront. A customer selects the desired service and credit amount, completes the checkout process, and receives an instant digital activation code. This code is then redeemed directly on the respective AI provider platform to renew or add funds to an existing user account without waiting for manual processing."
+submitted_at: "2026-12-18T05:06:26.518Z"
+verification:
+  status: verified
+  first_verified_at: "2026-12-18T05:06:26.518Z"
+  last_checked_at: "2026-12-18T05:06:26.518Z"
+  last_passed_at: "2026-12-18T05:06:26.518Z"
+  failure_count: 0
