@@ -22,8 +22,8 @@ submitted_at: 2026-12-17T13:33:30.772Z
 verification:
   status: pending
   first_verified_at: 2026-12-17T13:33:30.772Z
-  last_checked_at: 2026-12-18T11:57:13.267Z
+  last_checked_at: 2026-12-19T11:27:38.065Z
   last_passed_at: 2026-12-17T13:33:30.772Z
-  failure_count: 1
+  failure_count: 2
   failure_reason: no anchor with href starting https://www.promptfrenzy.com/directory or
     https://promptfrenzy.com/directory
