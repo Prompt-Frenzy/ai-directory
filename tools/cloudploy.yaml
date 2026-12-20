@@ -27,9 +27,9 @@ submitted_at: 2026-10-12T13:03:54.231Z
 verification:
   status: failed
   first_verified_at: 2026-10-12T13:03:54.231Z
-  last_checked_at: 2026-12-13T22:05:23.983Z
+  last_checked_at: 2026-12-20T12:45:29.552Z
   last_passed_at: 2026-11-22T14:47:50.968Z
-  failure_count: 3
+  failure_count: 4
   failure_reason: no anchor with href starting https://www.promptfrenzy.com/directory or
     https://promptfrenzy.com/directory
   failed_at: 2026-12-13T22:05:23.983Z

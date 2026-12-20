@@ -19,8 +19,8 @@ submitted_at: 2026-07-28T01:15:15.219Z
 verification:
   status: failed
   first_verified_at: 2026-07-28T01:15:15.219Z
-  last_checked_at: 2026-12-13T22:05:15.238Z
+  last_checked_at: 2026-12-20T12:45:17.655Z
   last_passed_at: 2026-11-22T14:47:35.998Z
-  failure_count: 3
+  failure_count: 4
   failure_reason: "fetch failed: HTTP 404"
   failed_at: 2026-12-13T22:05:15.238Z
