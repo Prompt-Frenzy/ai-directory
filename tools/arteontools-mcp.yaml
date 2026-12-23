@@ -1,6 +1,7 @@
 name: ArteonTools MCP
 url: https://arteontools.com/ai-assistants
-description: "Remote MCP server with eight read-only calculators for AI assistants: word counts, readability, WCAG contrast, colour formats, about 1,200 units and Roman numerals. No key needed."
+description: "Remote MCP server with eight read-only calculators for AI assistants: word counts,
+  readability, WCAG contrast, colour formats, about 1,200 units and Roman numerals. No key needed."
 category: productivity
 tags:
   - mcp
@@ -11,11 +12,17 @@ tags:
 pricing: free
 logo: https://arteontools.com/icon-512x512.png
 badge_url: https://arteontools.com/where-to-find-us
-sample_use_case: "ArteonTools MCP connects remote Model Context Protocol clients to eight read-only calculation utilities without requiring an API key. A user writing web copy can instruct an AI assistant to check a text draft for length and readability scores, evaluate color hex codes against WCAG contrast guidelines, and convert specific measurement units within the same workflow. The server processes these text and parameter inputs directly, returning precise numerical metrics and converted values for immediate inclusion in the final output."
-submitted_at: "2026-12-23T06:49:21.520Z"
+sample_use_case: ArteonTools MCP connects remote Model Context Protocol clients to eight read-only
+  calculation utilities without requiring an API key. A user writing web copy can instruct an AI
+  assistant to check a text draft for length and readability scores, evaluate color hex codes
+  against WCAG contrast guidelines, and convert specific measurement units within the same workflow.
+  The server processes these text and parameter inputs directly, returning precise numerical metrics
+  and converted values for immediate inclusion in the final output.
+submitted_at: 2026-12-23T06:49:21.520Z
 verification:
   status: verified
-  first_verified_at: "2026-12-23T06:49:21.520Z"
-  last_checked_at: "2026-12-23T06:49:21.520Z"
-  last_passed_at: "2026-12-23T06:49:21.520Z"
+  first_verified_at: 2026-12-23T06:49:21.520Z
+  last_checked_at: 2026-12-23T13:02:58.331Z
+  last_passed_at: 2026-12-23T13:02:58.331Z
   failure_count: 0
+  failure_reason: null

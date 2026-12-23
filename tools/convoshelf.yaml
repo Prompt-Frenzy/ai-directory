@@ -1,6 +1,7 @@
 name: ConvoShelf
 url: https://convoshelf.com/?utm_source=promptfrenzy&utm_medium=referral&utm_campaign=directory
-description: "Organize AI chats in folders, tag and search the conversations you have opened, indexed or imported, and export a single chat for free in Chrome, Edge or Firefox."
+description: Organize AI chats in folders, tag and search the conversations you have opened, indexed
+  or imported, and export a single chat for free in Chrome, Edge or Firefox.
 category: productivity
 tags:
   - chatgpt
@@ -9,14 +10,21 @@ tags:
   - grok
   - productivity
 pricing: freemium
-pricing_detail: "Free folders, tags, full-text search and single-chat export. Pro adds subfolders, colors and bulk export for $4.99 once."
+pricing_detail: Free folders, tags, full-text search and single-chat export. Pro adds subfolders,
+  colors and bulk export for $4.99 once.
 logo: https://convoshelf.com/icon.png
 badge_url: https://convoshelf.com/
-sample_use_case: "ConvoShelf is a browser extension for Chrome, Edge, and Firefox that helps users manage and retrieve their artificial intelligence chat history across multiple platforms. Users install the extension to automatically index, tag, and organize past conversations from tools like ChatGPT and Claude into custom folders. The interface provides a searchable archive where individuals can locate specific prompts or responses and export selected chats as standalone files for offline documentation."
-submitted_at: "2026-12-22T14:11:32.205Z"
+sample_use_case: ConvoShelf is a browser extension for Chrome, Edge, and Firefox that helps users
+  manage and retrieve their artificial intelligence chat history across multiple platforms. Users
+  install the extension to automatically index, tag, and organize past conversations from tools like
+  ChatGPT and Claude into custom folders. The interface provides a searchable archive where
+  individuals can locate specific prompts or responses and export selected chats as standalone files
+  for offline documentation.
+submitted_at: 2026-12-22T14:11:32.205Z
 verification:
   status: verified
-  first_verified_at: "2026-12-22T14:11:32.205Z"
-  last_checked_at: "2026-12-22T14:11:32.205Z"
-  last_passed_at: "2026-12-22T14:11:32.205Z"
+  first_verified_at: 2026-12-22T14:11:32.205Z
+  last_checked_at: 2026-12-23T13:02:58.562Z
+  last_passed_at: 2026-12-23T13:02:58.562Z
   failure_count: 0
+  failure_reason: null

@@ -29,7 +29,7 @@ sample_use_case: A user connects Sonist to their Kalshi or Polymarket account an
   rules.
 submitted_at: 2026-09-02T03:11:22.159Z
 verification:
-  status: failed
+  status: removed
   first_verified_at: 2026-09-02T03:11:22.159Z
   last_checked_at: 2026-12-20T12:46:14.346Z
   last_passed_at: 2026-11-01T13:42:32.874Z
@@ -37,3 +37,5 @@ verification:
   failure_reason: no anchor with href starting https://www.promptfrenzy.com/directory or
     https://promptfrenzy.com/directory
   failed_at: 2026-11-22T14:48:13.203Z
+  removed_at: 2026-12-23T13:03:01.268Z
+  removal_reason: badge-failure
