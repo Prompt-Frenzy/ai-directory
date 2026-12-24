@@ -1,0 +1,28 @@
+name: Audit Présence IA — Libellule ECO
+url: https://kallok-code.github.io/libellule-eco/audit-presence-ia.html
+description: "Audit de présence IA pour PME québécoises : 10 requêtes locales mesurées sur Google et les assistants IA, rapport HTML daté, plan de 5 actions. 25 $ CA, sans abonnement."
+category: other
+tags:
+  - seo
+  - geo
+  - audit
+  - quebec
+  - french
+pricing: paid
+pricing_detail: "25 CAD par audit, paiement USDC ou Interac"
+key_features:
+  - 10 requêtes locales mesurées
+  - rapport HTML daté
+  - plan de 5 actions
+  - sans abonnement
+platforms:
+  - web
+badge_url: https://kallok-code.github.io/libellule-eco/audit-presence-ia.html
+sample_use_case: Audit Presence IA provides small businesses in Quebec with a paid evaluation of their digital visibility across traditional search engines and conversational AI assistants. Users submit their local business details to run ten specific queries that test how often and accurately the company appears in automated recommendations. The service generates a dated HTML report accompanied by a practical five-step action plan to improve local search positioning. This one-time assessment requires no ongoing subscription.
+submitted_at: "2026-12-24T01:50:18.750Z"
+verification:
+  status: verified
+  first_verified_at: "2026-12-24T01:50:18.750Z"
+  last_checked_at: "2026-12-24T01:50:18.750Z"
+  last_passed_at: "2026-12-24T01:50:18.750Z"
+  failure_count: 0
