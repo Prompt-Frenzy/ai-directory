@@ -25,10 +25,12 @@ sample_use_case: A user opens the Открытки на каждый день bo
   also provides suggestions on who might appreciate this specific card and what message to include.
 submitted_at: 2026-11-21T08:46:21.250Z
 verification:
-  status: failed
+  status: removed
   first_verified_at: 2026-11-21T08:46:21.250Z
   last_checked_at: 2026-12-20T12:46:07.831Z
   last_passed_at: 2026-11-21T14:09:32.412Z
   failure_count: 11
   failure_reason: "fetch failed: HTTP 404"
   failed_at: 2026-11-23T17:18:15.006Z
+  removed_at: 2026-12-24T13:11:50.844Z
+  removal_reason: badge-failure
