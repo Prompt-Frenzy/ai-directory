@@ -1,0 +1,35 @@
+name: MartLLM
+url: https://martllm.com
+description: "Model marketplace MCP endpoint where competing sellers serve 1,462 text, image, video, speech and music models, and every call is quoted before it runs."
+category: other
+tags:
+  - model-marketplace
+  - price-quote
+  - mcp
+  - video-generation
+  - text-to-speech
+pricing: paid
+pricing_detail: "No free tier. Pay per request at the price the serving seller quotes; a failed request costs nothing. A 5-second 720p video quote was $0.5665, a short speech clip $0.00018."
+key_features:
+  - "Read-only tools get_model, list_models and quote price a call before it runs"
+  - "1,462 models across chat, image, video, speech and music"
+  - Keyless public endpoint for prices; a key only to generate
+  - MIT Claude Code plugin installs the same tools in one command
+works_with:
+  - claude-code
+  - codex
+  - cursor
+  - chatgpt
+platforms:
+  - api
+  - cli
+logo: https://martllm.com/favicon.svg
+badge_url: https://martllm.com
+sample_use_case: "MartLLM provides an MCP endpoint that allows users to access a marketplace of 1,462 competing AI models across text, image, video, speech, and music formats. Developers connect their applications to the endpoint to query multiple models for a specific generation task. Before executing any call, the system returns a precise price quote, enabling automated cost comparison and selection based on budget before the generation runs."
+submitted_at: "2026-12-24T14:18:59.195Z"
+verification:
+  status: verified
+  first_verified_at: "2026-12-24T14:18:59.195Z"
+  last_checked_at: "2026-12-24T14:18:59.195Z"
+  last_passed_at: "2026-12-24T14:18:59.195Z"
+  failure_count: 0
