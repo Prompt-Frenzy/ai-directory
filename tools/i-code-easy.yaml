@@ -1,0 +1,14 @@
+name: I Code Easy
+url: https://icodeeasy.ai/en/
+description: An independent API gateway for developers using Claude, GPT and Gemini, with usage-based pricing in CNY and per-request cost tracking.
+category: other
+pricing: paid
+badge_url: https://icodeeasy.ai/en/
+tags: [api-gateway, developer-tools, llm, multimodal]
+pricing_detail: Usage-based billing in CNY per model, with public input, output and cache prices for text requests.
+key_features:
+  - Use one API key across multiple models
+  - Compare model rates in CNY
+  - Track usage and cost by request
+works_with: [claude, gpt, gemini]
+platforms: [web, api]
