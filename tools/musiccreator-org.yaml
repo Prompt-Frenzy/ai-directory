@@ -1,0 +1,24 @@
+name: musiccreator.org
+url: https://musiccreator.org/
+description: "Listen to original demos and draft an AI song from a prompt or your own lyrics. Preview electronic, acoustic and ambient music styles."
+category: audio-generation
+tags:
+  - ai-music
+  - text-to-music
+  - music-generator
+  - song-generator
+pricing: freemium
+key_features:
+  - Text-to-song generation from a prompt or lyrics
+  - "Original demo previews across electronic, acoustic and ambient styles"
+  - Beat sequencer with WAV download
+  - Online MIDI editor and player
+badge_url: https://musiccreator.org/
+sample_use_case: "Musiccreator.org generates original audio tracks based on text prompts and user-provided lyrics. Users select a preferred genre such as electronic, acoustic, or ambient, and input descriptive tags or lyrical text into the generation interface. The platform then processes the request to output a previewable demo track that can be used for content creation, prototyping, or personal music projects."
+submitted_at: "2026-12-26T15:44:25.876Z"
+verification:
+  status: verified
+  first_verified_at: "2026-12-26T15:44:25.876Z"
+  last_checked_at: "2026-12-26T15:44:25.876Z"
+  last_passed_at: "2026-12-26T15:44:25.876Z"
+  failure_count: 0
