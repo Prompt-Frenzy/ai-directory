@@ -21,9 +21,10 @@ sample_use_case: A user uploads a reference photo of a product and enters a text
   it for use in marketing materials.
 submitted_at: 2026-11-09T12:07:20.568Z
 verification:
-  status: verified
+  status: pending
   first_verified_at: 2026-11-09T12:07:20.568Z
-  last_checked_at: 2026-12-20T12:45:54.697Z
+  last_checked_at: 2026-12-27T13:50:33.858Z
   last_passed_at: 2026-12-20T12:45:54.697Z
-  failure_count: 0
-  failure_reason: null
+  failure_count: 1
+  failure_reason: no anchor with href starting https://www.promptfrenzy.com/directory or
+    https://promptfrenzy.com/directory

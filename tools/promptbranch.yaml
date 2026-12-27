@@ -26,9 +26,9 @@ sample_use_case: A user can create a new prompt within PromptBranch and save it.
 submitted_by: NightRang3r
 submitted_at: 2026-09-26T20:48:34.521Z
 verification:
-  status: verified
+  status: pending
   first_verified_at: 2026-09-26T20:48:34.521Z
-  last_checked_at: 2026-12-20T12:46:10.547Z
+  last_checked_at: 2026-12-27T13:50:57.805Z
   last_passed_at: 2026-12-20T12:46:10.547Z
-  failure_count: 0
-  failure_reason: null
+  failure_count: 1
+  failure_reason: "fetch failed: This operation was aborted"

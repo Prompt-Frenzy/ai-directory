@@ -18,9 +18,10 @@ sample_use_case: A user connects their Instagram account to Contents Pilot. The 
   user's established brand voice.
 submitted_at: 2026-10-14T22:56:45.211Z
 verification:
-  status: verified
+  status: pending
   first_verified_at: 2026-10-14T22:56:45.211Z
-  last_checked_at: 2026-12-20T12:45:30.047Z
+  last_checked_at: 2026-12-27T13:50:05.180Z
   last_passed_at: 2026-12-20T12:45:30.047Z
-  failure_count: 0
-  failure_reason: null
+  failure_count: 1
+  failure_reason: no anchor with href starting https://www.promptfrenzy.com/directory or
+    https://promptfrenzy.com/directory
