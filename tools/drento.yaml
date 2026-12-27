@@ -1,0 +1,19 @@
+name: Drento
+url: https://drento.app
+description: Drento turns a web or mobile app brief into a set of editable screen designs that teams can export as PNG images or HTML and CSS.
+category: productivity
+tags:
+  - ui-design
+  - web-design
+  - mobile-apps
+pricing: paid
+logo: https://drento.app/icon.png
+badge_url: https://drento.app/featured
+sample_use_case: "Product teams use Drento to transform written project briefs into functional user interface layouts without manual sketching. A user pastes a text description of a mobile or web application feature into the platform, which then generates a complete set of editable screen designs. Once the layouts are reviewed and adjusted, the team exports the final screens as PNG images or raw HTML and CSS code for further development."
+submitted_at: "2026-12-27T10:43:19.407Z"
+verification:
+  status: verified
+  first_verified_at: "2026-12-27T10:43:19.407Z"
+  last_checked_at: "2026-12-27T10:43:19.407Z"
+  last_passed_at: "2026-12-27T10:43:19.407Z"
+  failure_count: 0
