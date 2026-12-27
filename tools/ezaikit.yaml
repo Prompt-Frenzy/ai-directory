@@ -1,6 +1,7 @@
 name: EZ AI Kit
 url: https://ezaikit.com/
-description: EZ AI Kit turns text prompts and reference photos into looping GIFs that creators can preview and download without a watermark.
+description: EZ AI Kit turns text prompts and reference photos into looping GIFs that creators can
+  preview and download without a watermark.
 category: video-generation
 tags:
   - gif
@@ -9,11 +10,15 @@ tags:
 pricing: freemium
 logo: https://ezaikit.com/logo-512.png
 badge_url: https://ezaikit.com/featured
-sample_use_case: "EZ AI Kit allows digital creators to generate custom animated loops for social media content and messaging platforms. Users type a descriptive text prompt and upload a reference photo to define the visual style and subject matter. The software processes these inputs to output a clean, watermark-free GIF ready for direct download and online publishing."
-submitted_at: "2026-12-27T05:19:06.458Z"
+sample_use_case: EZ AI Kit allows digital creators to generate custom animated loops for social
+  media content and messaging platforms. Users type a descriptive text prompt and upload a reference
+  photo to define the visual style and subject matter. The software processes these inputs to output
+  a clean, watermark-free GIF ready for direct download and online publishing.
+submitted_at: 2026-12-27T05:19:06.458Z
 verification:
   status: verified
-  first_verified_at: "2026-12-27T05:19:06.458Z"
-  last_checked_at: "2026-12-27T05:19:06.458Z"
-  last_passed_at: "2026-12-27T05:19:06.458Z"
+  first_verified_at: 2026-12-27T05:19:06.458Z
+  last_checked_at: 2026-12-27T12:37:46.644Z
+  last_passed_at: 2026-12-27T12:37:46.644Z
   failure_count: 0
+  failure_reason: null

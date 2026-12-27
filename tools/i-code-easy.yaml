@@ -24,9 +24,9 @@ platforms:
   - api
 submitted_at: 2026-12-25T05:30:15.015Z
 verification:
-  last_checked_at: 2026-12-26T12:23:05.971Z
+  last_checked_at: 2026-12-27T12:37:47.813Z
   status: verified
-  last_passed_at: 2026-12-26T12:23:05.971Z
+  last_passed_at: 2026-12-27T12:37:47.813Z
   first_verified_at: 2026-12-25T05:30:15.015Z
   failure_count: 0
   failure_reason: null
