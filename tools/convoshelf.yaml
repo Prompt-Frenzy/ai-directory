@@ -24,7 +24,7 @@ submitted_at: 2026-12-22T14:11:32.205Z
 verification:
   status: verified
   first_verified_at: 2026-12-22T14:11:32.205Z
-  last_checked_at: 2026-12-27T13:50:05.429Z
-  last_passed_at: 2026-12-27T13:50:05.429Z
+  last_checked_at: 2026-12-28T15:30:48.966Z
+  last_passed_at: 2026-12-28T15:30:48.966Z
   failure_count: 0
   failure_reason: null

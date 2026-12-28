@@ -1,6 +1,7 @@
 name: HandTextAI
 url: https://handtextai.com/
-description: "HandTextAI turns typed notes, equations and tables into handwritten pages with adjustable ink, spacing and paper, ready to print or export as images or PDF."
+description: HandTextAI turns typed notes, equations and tables into handwritten pages with
+  adjustable ink, spacing and paper, ready to print or export as images or PDF.
 category: productivity
 tags:
   - handwriting
@@ -9,22 +10,28 @@ tags:
   - typography
   - worksheets
 pricing: freemium
-pricing_detail: Preview without signing in. Five free JPG pages per new account. Monthly plans start at $5.99. PDF export is available on Pro and Premium.
+pricing_detail: Preview without signing in. Five free JPG pages per new account. Monthly plans start
+  at $5.99. PDF export is available on Pro and Premium.
 key_features:
   - Live page preview and editable source text
-  - "96 handwriting styles, including 11 free styles"
-  - "Equations and tables on lined, plain or grid paper"
-  - "Ink, margin, spacing and letter size controls"
+  - 96 handwriting styles, including 11 free styles
+  - Equations and tables on lined, plain or grid paper
+  - Ink, margin, spacing and letter size controls
   - Photo and Print modes
   - Create a personal font from handwriting samples with Premium
 logo: https://handtextai.com/web-app-manifest-512x512.png
 badge_url: https://handtextai.com/blog/free-text-to-handwriting
-sample_use_case: "Users input digital text, equations, or tables into the platform to convert typed content into realistic handwriting. The software applies customizable parameters for ink color, line spacing, and paper backgrounds to match individual handwriting styles. The final output exports as a high-resolution image or PDF file, ready for printing physical worksheets or digital submissions."
+sample_use_case: Users input digital text, equations, or tables into the platform to convert typed
+  content into realistic handwriting. The software applies customizable parameters for ink color,
+  line spacing, and paper backgrounds to match individual handwriting styles. The final output
+  exports as a high-resolution image or PDF file, ready for printing physical worksheets or digital
+  submissions.
 submitted_by: dortesy
-submitted_at: "2026-12-27T22:32:11.508Z"
+submitted_at: 2026-12-27T22:32:11.508Z
 verification:
   status: verified
-  first_verified_at: "2026-12-27T22:32:11.508Z"
-  last_checked_at: "2026-12-27T22:32:11.508Z"
-  last_passed_at: "2026-12-27T22:32:11.508Z"
+  first_verified_at: 2026-12-27T22:32:11.508Z
+  last_checked_at: 2026-12-28T15:30:50.503Z
+  last_passed_at: 2026-12-28T15:30:50.503Z
   failure_count: 0
+  failure_reason: null
