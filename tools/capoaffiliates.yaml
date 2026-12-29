@@ -1,6 +1,7 @@
 name: CapoAffiliates
 url: https://capo7200.github.io/capo-affiliates/
-description: "A directory of 117 SaaS affiliate programs with commission rates, cookie windows, and payout terms copied from each vendor's own terms."
+description: A directory of 117 SaaS affiliate programs with commission rates, cookie windows, and
+  payout terms copied from each vendor's own terms.
 category: other
 tags:
   - affiliate-marketing
@@ -9,10 +10,10 @@ tags:
   - seo
   - creator-economy
 pricing: freemium
-pricing_detail: "Free to browse. Featured placement $49/month per category, labelled as paid placement."
+pricing_detail: Free to browse. Featured placement $49/month per category, labelled as paid placement.
 key_features:
   - 117 verified SaaS affiliate programs across 8 categories
-  - "Commission rate, cookie window, and payout terms read from official vendor terms"
+  - Commission rate, cookie window, and payout terms read from official vendor terms
   - Filter by category or recurring commission only
   - Search and sort by rate or name
   - Source link and last-checked date on every card
@@ -25,12 +26,17 @@ works_with:
   - dub
   - trackdesk
 badge_url: https://capo7200.github.io/capo-affiliates/
-sample_use_case: "CapoAffiliates provides a curated database of 117 software-as-a-service affiliate programs. Users can search and filter the directory to compare specific commission rates, cookie durations, and payout terms compiled directly from vendor documentation. This resource helps content creators and affiliate marketers identify profitable partnership opportunities and evaluate program requirements before applying."
+sample_use_case: CapoAffiliates provides a curated database of 117 software-as-a-service affiliate
+  programs. Users can search and filter the directory to compare specific commission rates, cookie
+  durations, and payout terms compiled directly from vendor documentation. This resource helps
+  content creators and affiliate marketers identify profitable partnership opportunities and
+  evaluate program requirements before applying.
 submitted_by: capo7200
-submitted_at: "2026-12-29T02:36:45.676Z"
+submitted_at: 2026-12-29T02:36:45.676Z
 verification:
   status: verified
-  first_verified_at: "2026-12-29T02:36:45.676Z"
-  last_checked_at: "2026-12-29T02:36:45.676Z"
-  last_passed_at: "2026-12-29T02:36:45.676Z"
+  first_verified_at: 2026-12-29T02:36:45.676Z
+  last_checked_at: 2026-12-29T14:29:52.900Z
+  last_passed_at: 2026-12-29T14:29:52.900Z
   failure_count: 0
+  failure_reason: null
