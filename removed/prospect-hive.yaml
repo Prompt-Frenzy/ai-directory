@@ -28,7 +28,7 @@ sample_use_case: A clinical trial manager uses Hive Prospect to compare the cost
   populations. This helps them make informed decisions about trial design and site selection.
 submitted_at: 2026-10-13T21:39:43.472Z
 verification:
-  status: failed
+  status: removed
   first_verified_at: 2026-10-13T21:39:43.472Z
   last_checked_at: 2026-12-27T13:50:58.361Z
   last_passed_at: 2026-11-08T13:46:10.518Z
@@ -36,3 +36,5 @@ verification:
   failure_reason: no anchor with href starting https://www.promptfrenzy.com/directory or
     https://promptfrenzy.com/directory
   failed_at: 2026-11-29T15:47:40.206Z
+  removed_at: 2026-12-30T13:38:00.438Z
+  removal_reason: badge-failure

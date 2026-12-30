@@ -10,7 +10,7 @@ sample_use_case: A user uploads a selfie to MyLookStory to experiment with new h
   with the chosen style or color. The user can then save or further edit the generated image.
 submitted_at: 2026-11-12T02:08:09.636Z
 verification:
-  status: failed
+  status: removed
   first_verified_at: 2026-11-12T02:08:09.636Z
   last_checked_at: 2026-12-27T13:50:40.372Z
   last_passed_at: 2026-11-17T15:27:34.092Z
@@ -18,3 +18,5 @@ verification:
   failure_reason: no anchor with href starting https://www.promptfrenzy.com/directory or
     https://promptfrenzy.com/directory
   failed_at: 2026-11-29T15:47:33.683Z
+  removed_at: 2026-12-30T13:38:00.438Z
+  removal_reason: badge-failure
