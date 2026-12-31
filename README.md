@@ -12,7 +12,7 @@ Real tools on their own domain get a full listing. We reject junk (raw-IP hosts,
 
 **169 tools listed** &middot; 93 badge-verified &middot; 50 seed entries &middot; 3 pending &middot; 34 removed lifetime
 
-*8 newly badge-verified in the last 7 days.*
+*7 newly badge-verified in the last 7 days.*
 <!-- /AUTOGEN:STATS -->
 
 ---
