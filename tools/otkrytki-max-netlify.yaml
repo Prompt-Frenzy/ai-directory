@@ -1,6 +1,6 @@
 name: Открытки на каждый день
 url: https://otkrytki-max.spru.site/
-description: "Бот в MAX, который присылает готовый текст открытки к любому поводу и напоминает, когда поздравить."
+description: Бот в MAX, который присылает готовый текст открытки к любому поводу и напоминает, когда поздравить.
 category: chatbots
 pricing: free
 key_features:
@@ -11,12 +11,17 @@ works_with:
   - max
 logo: https://otkrytki-max.spru.site/apple-touch-icon.png
 badge_url: https://otkrytki-max.spru.site/
-sample_use_case: "Users interact with this Telegram chatbot to generate personalized greeting messages for birthdays, holidays, and other occasions. By sending the recipient's name and the specific event to the bot, the user receives a ready-to-use text message suitable for copying and sending. The bot also functions as a calendar assistant that stores important dates and sends automated reminders so the user never misses an opportunity to send congratulations."
+sample_use_case: Users interact with this Telegram chatbot to generate personalized greeting
+  messages for birthdays, holidays, and other occasions. By sending the recipient's name and the
+  specific event to the bot, the user receives a ready-to-use text message suitable for copying and
+  sending. The bot also functions as a calendar assistant that stores important dates and sends
+  automated reminders so the user never misses an opportunity to send congratulations.
 submitted_by: otkrytki255919
-submitted_at: "2027-01-02T04:20:14.031Z"
+submitted_at: 2027-01-02T04:20:14.031Z
 verification:
   status: verified
-  first_verified_at: "2027-01-02T04:20:14.031Z"
-  last_checked_at: "2027-01-02T04:20:14.031Z"
-  last_passed_at: "2027-01-02T04:20:14.031Z"
+  first_verified_at: 2027-01-02T04:20:14.031Z
+  last_checked_at: 2027-01-02T12:58:31.607Z
+  last_passed_at: 2027-01-02T12:58:31.607Z
   failure_count: 0
+  failure_reason: null

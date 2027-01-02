@@ -1,6 +1,7 @@
 name: Открытки на каждый день
 url: https://otkrytki-max.spru.site/
-description: "Бот в MAX присылает готовый текст открытки к любому поводу и напоминает, когда поздравить. Открыть: https://otkrytki-analytics.spru.run/bot/catalog-promptfrenzy"
+description: "Бот в MAX присылает готовый текст открытки к любому поводу и напоминает, когда
+  поздравить. Открыть: https://otkrytki-analytics.spru.run/bot/catalog-promptfrenzy"
 category: other
 tags:
   - greetings
@@ -8,11 +9,11 @@ tags:
   - cards
   - messenger
 pricing: free
-pricing_detail: "Полностью бесплатно, без регистрации и оплаты"
+pricing_detail: Полностью бесплатно, без регистрации и оплаты
 key_features:
   - Открытка дня по дате
   - Готовые тексты поздравлений
-  - "Подсказки, кому и что писать"
+  - Подсказки, кому и что писать
   - RSS-лента и виджет для сайтов
 works_with:
   - max messenger
@@ -21,12 +22,17 @@ platforms:
   - browser-extension
 logo: https://otkrytki-max.spru.site/apple-touch-icon.png
 badge_url: https://otkrytki-max.spru.site/
-sample_use_case: "Otkritki na kazhdy den is a messaging bot that generates custom greeting messages and sends timely reminders for upcoming holidays and personal events. Users select an occasion through the messenger interface, and the bot responds with ready-to-use congratulatory text tailored to the recipient. The output provides immediate phrasing that users can copy and send directly for birthdays, professional milestones, and seasonal holidays."
+sample_use_case: Otkritki na kazhdy den is a messaging bot that generates custom greeting messages
+  and sends timely reminders for upcoming holidays and personal events. Users select an occasion
+  through the messenger interface, and the bot responds with ready-to-use congratulatory text
+  tailored to the recipient. The output provides immediate phrasing that users can copy and send
+  directly for birthdays, professional milestones, and seasonal holidays.
 submitted_by: otkrytki255919
-submitted_at: "2027-01-02T04:20:56.190Z"
+submitted_at: 2027-01-02T04:20:56.190Z
 verification:
   status: verified
-  first_verified_at: "2027-01-02T04:20:56.190Z"
-  last_checked_at: "2027-01-02T04:20:56.190Z"
-  last_passed_at: "2027-01-02T04:20:56.190Z"
+  first_verified_at: 2027-01-02T04:20:56.190Z
+  last_checked_at: 2027-01-02T12:58:31.424Z
+  last_passed_at: 2027-01-02T12:58:31.424Z
   failure_count: 0
+  failure_reason: null
